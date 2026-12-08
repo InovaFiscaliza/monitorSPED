@@ -376,7 +376,7 @@ classdef ECD < handle
                             tableId = varargin{1};
                             filterIdx = varargin{2};
                             obj.GUI.tableView(filterIdx).id     = tableId;
-                            obj.GUI.tableView(filterIdx).filter = tableFiltering;
+                            obj.GUI.tableView(filterIdx).filter = model.TableFilter;
 
                         otherwise
                             error('model:ECD:UnexpectedUpdateType', 'Unexpected update type "%s" for property "%s".', updateType, propertyName);

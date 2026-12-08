@@ -473,6 +473,7 @@ classdef dockECDAccount_exported < matlab.apps.AppBase
 
             % Create IcmsMonthsPanel
             app.IcmsMonthsPanel = uipanel(app.GridLayout);
+            app.IcmsMonthsPanel.AutoResizeChildren = 'off';
             app.IcmsMonthsPanel.Layout.Row = 6;
             app.IcmsMonthsPanel.Layout.Column = [1 6];
 

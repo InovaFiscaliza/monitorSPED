@@ -66,7 +66,7 @@ classdef (Abstract) HtmlTextGenerator
             displayEntry(end+1) = struct('group', 'RENDERIZAÇÕES','value', renderCount);
             displayEntry(end+1) = struct('group', 'APLICATIVO', 'value', appVersion.application);
 
-            if ~isempty(eFiscalizaObj) && isvalid(eFiscalizaObj)
+            if ~isempty(eFiscalizaObj) && isvalid(eFiscalizaObj) && isprop(eFiscalizaObj, 'userAttributes') && ~isempty(eFiscalizaObj.userAttributes)
                 displayEntry(end+1) = struct('group', 'USUÁRIO AUTENTICADO', 'value', eFiscalizaObj.userAttributes);
             end            
         

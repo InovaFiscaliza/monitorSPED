@@ -304,6 +304,7 @@ classdef dockIcmsRate_exported < matlab.apps.AppBase
 
             % Create IcmsRateByMonthPanel
             app.IcmsRateByMonthPanel = uipanel(app.GridLayout);
+            app.IcmsRateByMonthPanel.AutoResizeChildren = 'off';
             app.IcmsRateByMonthPanel.Layout.Row = 3;
             app.IcmsRateByMonthPanel.Layout.Column = [1 5];
 

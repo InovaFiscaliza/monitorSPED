@@ -464,6 +464,7 @@ classdef dockECDFilter_exported < matlab.apps.AppBase
 
             % Create SpecificationPanel
             app.SpecificationPanel = uipanel(app.GridLayout);
+            app.SpecificationPanel.AutoResizeChildren = 'off';
             app.SpecificationPanel.Layout.Row = 4;
             app.SpecificationPanel.Layout.Column = [1 3];
 
